@@ -1,8 +1,11 @@
-title: Tu Nombre
-email: tu_email@ejemplo.com
-description: "Ingeniería, Deporte y Lifestyle"
+title: Ignacio Romero Aravena
+email: ignacio.romero.a@outlook.cl
+description: "Ingeniería, deportes y chispop"
+author: Ignacio Romero Aravena
+lang: es
 baseurl: ""
-url: "http://localhost:4000"
+url: "https://tnacho-23.github.io"
+github_username: tnacho-23
 # theme: minima
 plugins:
   - jekyll-feed

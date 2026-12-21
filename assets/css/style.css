@@ -173,3 +173,143 @@ h2 { color: var(--primary-blue); font-size: 1.5rem; }
   /* Sombra más pronunciada para que la foto "flote" sobre el fondo */
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 }
+/* Tabla de records */
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 2rem;
+}
+
+.records-table th,
+.records-table td {
+  padding: 0.7rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--soft-blue);
+}
+
+.records-table th {
+  background-color: var(--soft-blue);
+  color: var(--primary-blue);
+}
+
+.records-table td:nth-child(2) {
+  font-weight: bold;
+}
+
+/* Vitrina de Strava */
+.strava-vitrina {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+  margin: 1rem 0 2rem;
+}
+
+.strava-vitrina > div {
+  min-width: 0;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.strava-vitrina iframe {
+  width: 100% !important;
+  display: block;
+}
+
+@media (max-width: 800px) {
+  .strava-vitrina { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+  .strava-vitrina { grid-template-columns: 1fr; }
+}
+
+.strava-item h4 {
+  margin: 0;
+  padding: 0.8rem 1rem 0.2rem;
+  font-size: 1rem;
+  color: var(--text-dark);
+}
+
+/* Home */
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.home-card {
+  display: block;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem 2rem;
+  text-decoration: none;
+  color: var(--text-dark);
+  transition: transform 0.2s;
+}
+
+.home-card:hover {
+  transform: translateY(-3px);
+}
+
+.home-card h3 {
+  margin: 0 0 0.5rem;
+  color: var(--primary-blue);
+}
+
+.home-card p {
+  margin: 0 0 1rem;
+  color: var(--text-gray);
+}
+
+.home-card-link {
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .home-grid { grid-template-columns: 1fr; }
+}
+
+/* Menús desplegables de la vitrina */
+.vitrina-more {
+  margin: 0.5rem 0 2rem;
+}
+
+.vitrina-more > summary {
+  cursor: pointer;
+  display: inline-block;
+  background-color: var(--soft-blue);
+  color: var(--primary-blue);
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  list-style: none;
+  transition: background-color 0.2s;
+}
+
+.vitrina-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+.vitrina-more > summary::before {
+  content: "+ ";
+}
+
+.vitrina-more[open] > summary::before {
+  content: "− ";
+}
+
+.vitrina-more > summary:hover {
+  background-color: #dbe6f3;
+}
+
+.vitrina-more .vitrina-event {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.1rem;
+  color: var(--primary-blue);
+}

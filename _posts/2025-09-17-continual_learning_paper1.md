@@ -1,26 +1,10 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <title>Continual Learning For Object Classification Using Gaussian Modeling</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="/assets/css/style.css">
-</head>
-<body>
-  <header>
-  <nav>
-    <a href="/">Home</a>
-    <a href="/ingenieria/">Ingeniería</a>
-    <a href="/deporte/">Deporte</a>
-    <a href="/journal/">Journal</a>
-    <a href="/cv/">CV</a>
-  </nav>
-  
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</header>
-
-  <main>
-    <div class="card" style="text-align: justify;"> 
+---
+layout: default
+title: "Continual Learning For Object Classification Using Gaussian Modeling"
+date: 2025-09-17
+categories: ingenieria
+---
+<div class="card" style="text-align: justify;"> 
   <h1>Continual Learning</h1>
 
   <p> Hace algunos meses junto a mi profesor guía, dr. Javier Ruiz del Solar, y mi profesor co-guía, dr. Patricio Loncomilla, presentamos en la Conferencia Internacional sobre Análisis de Imágenes y Procesamiento (ICIAP) resultados preliminares sobre mi tesis en el paper titulado "Continual Object Learning Using Gaussian Modeling". </p>
@@ -28,12 +12,15 @@
   <p> Los proceedings ya fueron publicados y nuestro trabajo se encuentra disponible aquí: 
   
   <div style="display: flex; justify-content: center; margin-top: 1rem; margin-bottom: 1rem;">
-    <a href="https://link.springer.com/chapter/10.1007/978-3-032-11381-8_16" target="_blank" rel="noopener noreferrer" style="background-color: #004a99; color: white; padding: 10px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-flex; align-items: center; gap: 8px;">
+    <a href="https://link.springer.com/chapter/10.1007/978-3-032-11381-8_16" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       style="background-color: #004a99; color: white; padding: 10px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-flex; align-items: center; gap: 8px;">
       <i class="fas fa-file-pdf"></i> Ver Paper en Springer
     </a>
   </div>
 
-  <hr />
+  <hr>
 
   <h3>Resumen del Trabajo</h3>
   <p>En esta investigación, proponemos un sistema de reconocimiento de objetos capaz de aprender de forma continua, abordando el desafío de incorporar nuevas clases sin necesidad de reentrenar modelos completos ni sufrir de "olvido catastrófico".</p>
@@ -41,7 +28,7 @@
   <div class="carousel-container">
 
   <div class="carousel-item">
-    <img src="/assets/images/ingenieria/continual_learning/diagram.png" alt="Diagram" />
+    <img src="/assets/images/ingenieria/continual_learning/diagram.png" alt="Diagram">
   </div>
   </div>
 
@@ -61,12 +48,3 @@
     <li>Para aprender una nueva clase y alcanzar un <strong>80% de accuracy</strong>, el modelo solo requiere entre 20 y 30 ejemplos.</li>
     <li>Con 40 a 50 ejemplos, el accuracy logra superar el 90%, demostrando una gran capacidad de aprendizaje rápido y secuencial.</li>
   </ul>
-</p></div>
-
-  </main>
-  <footer style="text-align: center; padding: 2rem; color: #718096; font-size: 0.9rem;">
-  <p>&copy; 2026 Ignacio Romero Aravena. Todos los derechos reservados.</p>
-</footer>
-
-</body>
-</html>

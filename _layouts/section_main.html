@@ -2,17 +2,31 @@
 layout: default
 ---
 <div class="card">
+  {% unless page.category_filter or page.no_blog %}
   <div class="sub-nav">
     <a href="{{ page.url }}" class="active">Main</a>
-    
+
     <a href="blog/">Blog</a>
   </div>
+  {% endunless %}
 
   <h1>{{ page.title }}</h1>
-  
+
   <div class="intro-content">
     {{ content }}
   </div>
 
+  {% if page.category_filter %}
+  <h2 style="margin-top: 2rem;">Blog</h2>
+  <div class="blog-list">
+    {% for post in site.posts %}
+      {% if post.categories contains page.category_filter %}
+        <div style="border-bottom: 1px solid #eee; padding: 1rem 0;">
+          <h3 style="margin:0;"><a href="{{ post.url | relative_url }}" style="color: var(--primary-blue); text-decoration:none;">{{ post.title }}</a></h3>
+          <small style="color: #999;">{{ post.date | date: "%d %b, %Y" }}</small>
+        </div>
+      {% endif %}
+    {% endfor %}
   </div>
+  {% endif %}
 </div>

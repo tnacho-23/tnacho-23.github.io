@@ -2,7 +2,110 @@
 layout: section_main
 title: Deporte
 permalink: /deporte/
+no_blog: true
 ---
+### Mis Records
+
+<table class="records-table">
+  <thead>
+    <tr><th>Distancia</th><th>Tiempo</th><th>Ritmo (min/km)</th><th>Carrera</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>5K</td><td>19'29"</td><td>3'54"</td><td>5K Gana Santiago 2025</td></tr>
+    <tr><td>10K</td><td>38'13"</td><td>3'49"</td><td>10K Maratón Fedachi 2025</td></tr>
+    <tr><td>21K</td><td>1h 27'12"</td><td>4'08"</td><td>21K Asics Golden Run 2026</td></tr>
+    <tr><td>42K</td><td>3h 12'33"</td><td>4'34"</td><td>42K Baires 2025</td></tr>
+  </tbody>
+</table>
+
+### Vitrina de Actividades
+
+#### Maratón
+
+<div class="strava-vitrina">
+  <div class="strava-item">
+    <h4>Maratón de Viña 2026</h4>
+    <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="20448981175" data-style="standard" data-from-embed="false" data-token="2dFFT9FOk7VTAS3yZREjOGYKduu59SmhCDSVyKzhoG4"></div>
+  </div>
+  <div class="strava-item">
+    <h4>Maratón de Santiago 2026</h4>
+    <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="18267633110" data-style="standard" data-from-embed="false" data-token="80q1HLvMN3rm4sGsVltVpGBMJS2-PVR2WTMtI41mMkM"></div>
+  </div>
+  <div class="strava-item">
+    <h4>Maratón de Buenos Aires 2025</h4>
+    <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="15888776749" data-style="standard" data-from-embed="false" data-token="Ox4WVF1spaYqqBwaNMaiMT12mHr-4_cJ68YnG5SR_zc"></div>
+  </div>
+</div>
+
+<details class="vitrina-more">
+  <summary>Ver más maratones</summary>
+  <div class="strava-vitrina">
+    <div class="strava-item">
+      <h4>Maratón de Santiago 2025</h4>
+      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="14520630816" data-style="standard" data-from-embed="false" data-token="JA0TKyho9i1MTSY-CZSwc1BdpzMGDw0Kaqwxa_eNc6E"></div>
+    </div>
+    <div class="strava-item">
+      <h4>Maratón de Viña 2024</h4>
+      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="12591220589" data-style="standard" data-from-embed="false" data-token="DDpPXqL3oxXeKNgi8NtVUwNL6M4KM2XsMdiymNEBoWg"></div>
+    </div>
+  </div>
+</details>
+
+#### Triatlón
+
+##### Ironman 70.3 Valdivia 2026
+
+<div class="strava-vitrina">
+  <div class="strava-item">
+    <h4>Natación</h4>
+    <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21170067917" data-style="standard" data-from-embed="false" data-token="YSefoZRLBb_6fuBKnNQpMhfQpSvsZgK5vVvLI6cqw0I"></div>
+  </div>
+  <div class="strava-item">
+    <h4>Ciclismo</h4>
+    <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21170067967" data-style="standard" data-from-embed="false" data-token="Rk5bCP13Rd01IrVfMZDtzvz5IJvlL-YQlsGEyYc0X9U"></div>
+  </div>
+  <div class="strava-item">
+    <h4>Trote</h4>
+    <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21170067957" data-style="standard" data-from-embed="false" data-token="HA7UAX4B6OWmEj8cuqkRC7rayWS_Ri6Q_js8vsKPLhU"></div>
+  </div>
+</div>
+
+<details class="vitrina-more">
+  <summary>Ver más triatlones</summary>
+  <h5 class="vitrina-event">5150 Iquique 2026</h5>
+  <div class="strava-vitrina">
+    <div class="strava-item">
+      <h4>Natación</h4>
+      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="19100019163" data-style="standard" data-from-embed="false" data-token="yjbm7ki9soGPhbVH8IosFd7jJrjYk56pWfhLE-eW4MU"></div>
+    </div>
+    <div class="strava-item">
+      <h4>Ciclismo</h4>
+      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="19100019108" data-style="standard" data-from-embed="false" data-token="R9h-PshgeRJ5NsED-Wlpc4wtbqZOxnw5eEa-CwNd2kU"></div>
+    </div>
+    <div class="strava-item">
+      <h4>Trote</h4>
+      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="19100019176" data-style="standard" data-from-embed="false" data-token="3mq0qSEXDXk00EDg3PfZrtj1COO9vJxuK9PCN1OA45w"></div>
+    </div>
+  </div>
+  <h5 class="vitrina-event">Ironman 70.3 Puerto Varas 2026</h5>
+  <div class="strava-vitrina">
+    <div class="strava-item">
+      <h4>Natación</h4>
+      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="18083935657" data-style="standard" data-from-embed="false" data-token="D4nOQeWKE0hsbfhGodihAdadt2I07Ekf51e7U5J4BvY"></div>
+    </div>
+    <div class="strava-item">
+      <h4>Ciclismo</h4>
+      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="18083935813" data-style="standard" data-from-embed="false" data-token="8HmJJFjt8XbL8rYPC5pyHsOZeRdkJkcGcExPVAV8tIo"></div>
+    </div>
+    <div class="strava-item">
+      <h4>Trote</h4>
+      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="18083935847" data-style="standard" data-from-embed="false" data-token="cB8NlOkxXF-3Lqlun0BFFgECB6rHvVBVfW0vi_LKOsY"></div>
+    </div>
+  </div>
+</details>
+
+<script src="https://strava-embeds.com/embed.js"></script>
+
 ### Mis redes
 
 <hr style="margin: 2rem 0; border: 0; border-top: 1px solid #eee;">
@@ -25,71 +128,3 @@ permalink: /deporte/
     <i class="fas fa-envelope"></i> Contacto
   </a>
   </div>
-
-
-### Vitrina de Records
-
-  <div class="carousel-container">
-
-    <div class="carousel-item">
-      <img src="/assets/images/deporte/deporte/42k.jpeg" alt="Maratón">
-    </div>
-
-    <div class="carousel-item">
-      <img src="/assets/images/deporte/deporte/21k.jpeg" alt="Media Maratón">
-    </div>
-
-
-    <div class="carousel-item">
-      <img src="/assets/images/deporte/deporte/10k.jpeg" alt="10k">
-    </div>
-
-    <div class="carousel-item">
-      <img src="/assets/images/deporte/deporte/5k.jpeg" alt="5k">
-    </div>
-
-    <div class="carousel-item">
-      <img src="/assets/images/deporte/deporte/sprint.jpeg" alt="Sprint">
-    </div>
-
-    <!-- <div class="carousel-item">
-      <img src="/assets/images/journal/journal/ucursos6.png" alt="Olímpico">
-    </div>
-
-    <div class="carousel-item">
-      <img src="/assets/images/journal/journal/ucursos6.png" alt="IM 70.3">
-    </div>
-
-    <div class="carousel-item">
-      <img src="/assets/images/journal/journal/ucursos6.png" alt="IM Full">
-    </div>  -->
-
-  </div>
-
-  <p style="font-size: 0.8rem; color: #718096; margin-top: 0.5rem;">
-    Desliza hacia los lados para ver más fotos →
-  </p>
-
-### Marcas <3
-
-<div class="carousel-container">
-
-  <div class="carousel-item" style="display: flex; flex-direction: column; justify-content: space-between; height: auto; min-width: fit-content; align-items: center; padding-bottom: 10px;">
-    <a href="https://adversabrand.cl/" target="_blank" style="display: block; line-height: 0;">
-      <img src="/assets/images/deporte/deporte/adversa.png" alt="Adversa" style="width: 100%; height: auto; object-fit: cover;">
-    </a>
-    <span style="font-size: 1.25rem; color: #718096; margin-top: 5px; line-height: 1.2;">Código: NACHOADVERSA</span>
-  </div>
-
-  <div class="carousel-item" style="display: flex; flex-direction: column; justify-content: space-between; height: auto; min-width: fit-content; align-items: center; padding-bottom: 10px;">
-    <a href="https://deboerwetsuits.com/" target="_blank" style="display: block; line-height: 0;">
-      <img src="/assets/images/deporte/deporte/deboer.png" alt="Deboer" style="width: 100%; height: auto; object-fit: cover;">
-    </a>
-    <span style="font-size: 1.25rem; color: #718096; margin-top: 5px; line-height: 1.2;">Código: 👀</span>
-  </div>
-
-</div>
-
-<p style="font-size: 0.8rem; color: #718096; margin-top: 0.5rem;">
-  Desliza hacia los lados para ver más marcas →
-</p>
