@@ -313,3 +313,42 @@ h2 { color: var(--primary-blue); font-size: 1.5rem; }
   font-size: 1.1rem;
   color: var(--primary-blue);
 }
+
+/* Vitrina de maratones: 2 por fila */
+.strava-vitrina.strava-vitrina-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 520px) {
+  .strava-vitrina.strava-vitrina-2 { grid-template-columns: 1fr; }
+
+  /* Tabla de records un poco más angosta en teléfonos */
+  .records-table { font-size: 0.9rem; }
+
+  .records-table th,
+  .records-table td { padding: 0.5rem 0.5rem; }
+}
+
+/* Texto del botón según estado del menú */
+.vitrina-more .less-text { display: none; }
+.vitrina-more[open] .more-text { display: none; }
+.vitrina-more[open] .less-text { display: inline; }
+
+/* Maratones más compactas: la altura de la tarjeta de Strava depende de su ancho */
+.strava-vitrina.strava-vitrina-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 2 por fila; si queda una sola al final, se centra */
+.strava-vitrina-2 > .strava-item {
+  flex: 0 0 calc(50% - 0.5rem);
+}
+
+@media (max-width: 520px) {
+  .strava-vitrina-2 > .strava-item { flex-basis: 100%; }
+}

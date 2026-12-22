@@ -22,7 +22,7 @@ no_blog: true
 
 #### Maratón
 
-<div class="strava-vitrina">
+<div class="strava-vitrina strava-vitrina-2">
   <div class="strava-item">
     <h4>Maratón de Viña 2026</h4>
     <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="20448981175" data-style="standard" data-from-embed="false" data-token="2dFFT9FOk7VTAS3yZREjOGYKduu59SmhCDSVyKzhoG4"></div>
@@ -31,22 +31,22 @@ no_blog: true
     <h4>Maratón de Santiago 2026</h4>
     <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="18267633110" data-style="standard" data-from-embed="false" data-token="80q1HLvMN3rm4sGsVltVpGBMJS2-PVR2WTMtI41mMkM"></div>
   </div>
-  <div class="strava-item">
-    <h4>Maratón de Buenos Aires 2025</h4>
-    <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="15888776749" data-style="standard" data-from-embed="false" data-token="Ox4WVF1spaYqqBwaNMaiMT12mHr-4_cJ68YnG5SR_zc"></div>
-  </div>
 </div>
 
 <details class="vitrina-more">
-  <summary>Ver más maratones</summary>
-  <div class="strava-vitrina">
+  <summary><span class="more-text">Ver más maratones</span><span class="less-text">Ver menos maratones</span></summary>
+  <div class="strava-vitrina strava-vitrina-2">
+    <div class="strava-item">
+      <h4>Maratón de Buenos Aires 2025</h4>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="15888776749" data-style="standard" data-from-embed="false" data-token="Ox4WVF1spaYqqBwaNMaiMT12mHr-4_cJ68YnG5SR_zc"></div>
+    </div>
     <div class="strava-item">
       <h4>Maratón de Santiago 2025</h4>
-      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="14520630816" data-style="standard" data-from-embed="false" data-token="JA0TKyho9i1MTSY-CZSwc1BdpzMGDw0Kaqwxa_eNc6E"></div>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="14520630816" data-style="standard" data-from-embed="false" data-token="JA0TKyho9i1MTSY-CZSwc1BdpzMGDw0Kaqwxa_eNc6E"></div>
     </div>
     <div class="strava-item">
       <h4>Maratón de Viña 2024</h4>
-      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="12591220589" data-style="standard" data-from-embed="false" data-token="DDpPXqL3oxXeKNgi8NtVUwNL6M4KM2XsMdiymNEBoWg"></div>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="12591220589" data-style="standard" data-from-embed="false" data-token="DDpPXqL3oxXeKNgi8NtVUwNL6M4KM2XsMdiymNEBoWg"></div>
     </div>
   </div>
 </details>
@@ -71,40 +71,56 @@ no_blog: true
 </div>
 
 <details class="vitrina-more">
-  <summary>Ver más triatlones</summary>
+  <summary><span class="more-text">Ver más triatlones</span><span class="less-text">Ver menos triatlones</span></summary>
   <h5 class="vitrina-event">5150 Iquique 2026</h5>
   <div class="strava-vitrina">
     <div class="strava-item">
       <h4>Natación</h4>
-      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="19100019163" data-style="standard" data-from-embed="false" data-token="yjbm7ki9soGPhbVH8IosFd7jJrjYk56pWfhLE-eW4MU"></div>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="19100019163" data-style="standard" data-from-embed="false" data-token="yjbm7ki9soGPhbVH8IosFd7jJrjYk56pWfhLE-eW4MU"></div>
     </div>
     <div class="strava-item">
       <h4>Ciclismo</h4>
-      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="19100019108" data-style="standard" data-from-embed="false" data-token="R9h-PshgeRJ5NsED-Wlpc4wtbqZOxnw5eEa-CwNd2kU"></div>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="19100019108" data-style="standard" data-from-embed="false" data-token="R9h-PshgeRJ5NsED-Wlpc4wtbqZOxnw5eEa-CwNd2kU"></div>
     </div>
     <div class="strava-item">
       <h4>Trote</h4>
-      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="19100019176" data-style="standard" data-from-embed="false" data-token="3mq0qSEXDXk00EDg3PfZrtj1COO9vJxuK9PCN1OA45w"></div>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="19100019176" data-style="standard" data-from-embed="false" data-token="3mq0qSEXDXk00EDg3PfZrtj1COO9vJxuK9PCN1OA45w"></div>
     </div>
   </div>
   <h5 class="vitrina-event">Ironman 70.3 Puerto Varas 2026</h5>
   <div class="strava-vitrina">
     <div class="strava-item">
       <h4>Natación</h4>
-      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="18083935657" data-style="standard" data-from-embed="false" data-token="D4nOQeWKE0hsbfhGodihAdadt2I07Ekf51e7U5J4BvY"></div>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="18083935657" data-style="standard" data-from-embed="false" data-token="D4nOQeWKE0hsbfhGodihAdadt2I07Ekf51e7U5J4BvY"></div>
     </div>
     <div class="strava-item">
       <h4>Ciclismo</h4>
-      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="18083935813" data-style="standard" data-from-embed="false" data-token="8HmJJFjt8XbL8rYPC5pyHsOZeRdkJkcGcExPVAV8tIo"></div>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="18083935813" data-style="standard" data-from-embed="false" data-token="8HmJJFjt8XbL8rYPC5pyHsOZeRdkJkcGcExPVAV8tIo"></div>
     </div>
     <div class="strava-item">
       <h4>Trote</h4>
-      <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="18083935847" data-style="standard" data-from-embed="false" data-token="cB8NlOkxXF-3Lqlun0BFFgECB6rHvVBVfW0vi_LKOsY"></div>
+      <div class="strava-embed-lazy" data-embed-type="activity" data-embed-id="18083935847" data-style="standard" data-from-embed="false" data-token="cB8NlOkxXF-3Lqlun0BFFgECB6rHvVBVfW0vi_LKOsY"></div>
     </div>
   </div>
 </details>
 
 <script src="https://strava-embeds.com/embed.js"></script>
+<script>
+  // Las tarjetas de los menús cerrados se cargan recién al abrirlos:
+  // Strava mide el alto al cargar y, si están ocultas, quedan en 1px.
+  document.querySelectorAll('details.vitrina-more').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open || d.dataset.loaded) return;
+      d.dataset.loaded = '1';
+      d.querySelectorAll('.strava-embed-lazy').forEach(function (el) {
+        el.className = 'strava-embed-placeholder';
+      });
+      var sc = document.createElement('script');
+      sc.src = 'https://strava-embeds.com/embed.js';
+      document.body.appendChild(sc);
+    });
+  });
+</script>
 
 ### Mis redes
 
