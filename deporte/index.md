@@ -11,10 +11,10 @@ no_blog: true
     <tr><th>Distancia</th><th>Tiempo</th><th>Ritmo (min/km)</th><th>Carrera</th></tr>
   </thead>
   <tbody>
-    <tr><td>5K</td><td>19'29"</td><td>3'54"</td><td>5K Gana Santiago 2025</td></tr>
-    <tr><td>10K</td><td>38'13"</td><td>3'49"</td><td>10K Maratón Fedachi 2025</td></tr>
-    <tr><td>21K</td><td>1h 27'12"</td><td>4'08"</td><td>21K Asics Golden Run 2026</td></tr>
-    <tr><td>42K</td><td>3h 12'33"</td><td>4'34"</td><td>42K Baires 2025</td></tr>
+    <tr><td>5K</td><td>19'29"</td><td>3'54"</td><td><a href="https://www.strava.com/activities/16332028995" target="_blank" rel="noopener noreferrer">5K Gana Santiago 2025</a></td></tr>
+    <tr><td>10K</td><td>38'13"</td><td>3'49"</td><td><a href="https://www.strava.com/activities/16542152536" target="_blank" rel="noopener noreferrer">10K Maratón Fedachi 2025</a></td></tr>
+    <tr><td>21K</td><td>1h 27'12"</td><td>4'08"</td><td><a href="https://www.strava.com/activities/19569877474" target="_blank" rel="noopener noreferrer">21K Asics Golden Run 2026</a></td></tr>
+    <tr><td>42K</td><td>3h 12'33"</td><td>4'34"</td><td><a href="https://www.strava.com/activities/15888776749" target="_blank" rel="noopener noreferrer">42K Baires 2025</a></td></tr>
   </tbody>
 </table>
 

@@ -4,7 +4,6 @@ title: Home
 ---
 <div class="card" style="text-align: center;">
   <h1>Ignacio Romero Aravena</h1>
-  <p>Ingeniería, deportes y chispop :p</p>
 
   <div style="text-align: justify; margin-top: 1.5rem;">
     <h2>Sobre mí</h2>
