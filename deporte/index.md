@@ -53,7 +53,7 @@ no_blog: true
 
 #### Triatlón
 
-##### Ironman 70.3 Valdivia 2026
+<h5 class="vitrina-event">Ironman 70.3 Valdivia 2026</h5>
 
 <div class="strava-vitrina">
   <div class="strava-item">
